@@ -1,0 +1,9 @@
+-- Tambahkan kolom payment_method dan payment_status ke tabel orders yang sudah ada
+ALTER TABLE orders
+ADD COLUMN payment_method ENUM('transfer', 'cod') NOT NULL DEFAULT 'transfer' AFTER status,
+ADD COLUMN payment_status ENUM('pending', 'unpaid', 'paid', 'failed') NOT NULL DEFAULT 'pending' AFTER payment_method;
+
+-- Update data lama (sample data) agar konsisten
+UPDATE orders SET payment_method = 'transfer', payment_status = 'paid' WHERE customer_email = 'budi@email.com';
+UPDATE orders SET payment_method = 'cod', payment_status = 'unpaid' WHERE customer_email = 'siti@email.com';
+UPDATE orders SET payment_method = 'transfer', payment_status = 'pending' WHERE customer_email = 'ahmad@email.com';

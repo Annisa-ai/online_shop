@@ -1,0 +1,64 @@
+{
+    "products": [
+        {
+            "id": "p1",
+            "name": "Annisa Velvet Matte Lipstick",
+            "category": "Lipstick",
+            "price": 89000,
+            "image": "https://images.pexels.com/photos/2917622/pexels-photo-2917622.jpeg?w=300&h=300&fit=crop",
+            "rating": 4.8,
+            "stock": 25,
+            "description": "Lipstick matte velvet dengan tekstur lembut dan warna tahan lama."
+        },
+        {
+            "id": "p2",
+            "name": "Dewy Cushion Foundation",
+            "category": "Face",
+            "price": 125000,
+            "image": "https://images.pexels.com/photos/3373736/pexels-photo-3373736.jpeg?w=300&h=300&fit=crop",
+            "rating": 4.6,
+            "stock": 18,
+            "description": "Foundation cushion dengan finish dewy dan coverage medium to full."
+        },
+        {
+            "id": "p3",
+            "name": "Annisa Glass Skin Serum",
+            "category": "Skincare",
+            "price": 159000,
+            "image": "https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?w=300&h=300&fit=crop",
+            "rating": 4.9,
+            "stock": 12,
+            "description": "Serum pencerah wajah untuk hasil glass skin dalam 14 hari."
+        },
+        {
+            "id": "p4",
+            "name": "Soft Blush Powder",
+            "category": "Cheek",
+            "price": 65000,
+            "image": "https://images.pexels.com/photos/5409750/pexels-photo-5409750.jpeg?w=300&h=300&fit=crop",
+            "rating": 4.7,
+            "stock": 30,
+            "description": "Blush powder dengan pigmentasi ringan dan hasil natural."
+        },
+        {
+            "id": "p5",
+            "name": "Waterproof Eyeliner",
+            "category": "Eyes",
+            "price": 49000,
+            "image": "https://images.pexels.com/photos/6479157/pexels-photo-6479157.jpeg?w=300&h=300&fit=crop",
+            "rating": 4.5,
+            "stock": 40,
+            "description": "Eyeliner waterproof tahan lama, tidak mudah luntur."
+        },
+        {
+            "id": "p6",
+            "name": "Brightening Mist",
+            "category": "Skincare",
+            "price": 75000,
+            "image": "https://images.pexels.com/photos/4041391/pexels-photo-4041391.jpeg?w=300&h=300&fit=crop",
+            "rating": 4.4,
+            "stock": 22,
+            "description": "Face mist dengan vitamin C untuk menyegarkan wajah."
+        }
+    ]
+}

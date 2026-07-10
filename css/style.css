@@ -1,0 +1,253 @@
+/* Custom CSS untuk Annisa Cosmetics */
+
+:root {
+    --font-heading: 'Outfit', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-body: 'Poppins', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+* {
+    font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6,
+.text-2xl, .text-3xl, .text-4xl, .text-xl, .text-lg,
+.section-title, .page-title, .card-title, .hero-title, .brand-title {
+    font-family: var(--font-heading);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #fce7f3;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #f9a8d4;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #f472b6;
+}
+
+/* Card Hover Effect */
+.card-hover {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-hover:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 25px -12px rgba(236, 72, 153, 0.2);
+}
+
+/* Input Focus Effect */
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #f9a8d4;
+    border-color: #f472b6;
+}
+
+/* Toast Notification */
+.toast-notif {
+    animation: slideUp 0.3s ease forwards;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Modal Overlay */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.modal-content {
+    background: white;
+    border-radius: 1.5rem;
+    max-width: 28rem;
+    width: 90%;
+    padding: 1.5rem;
+    animation: modalSlideIn 0.3s ease;
+    max-height: 85vh;
+    overflow-y: auto;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+@keyframes modalSlideIn {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 50%, #fbcfe8 100%);
+    position: relative;
+    overflow: hidden;
+    border-radius: 1.5rem;
+}
+
+/* Product Card */
+.card-product {
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    border: 1px solid #fce7f3;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.card-product:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+    border-color: #f9a8d4;
+}
+
+/* Button */
+.btn-primary {
+    background-color: #ec489a;
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #db2777;
+    transform: scale(1.02);
+}
+
+.btn-outline {
+    border: 1px solid #f9a8d4;
+    color: #db2777;
+    padding: 0.5rem 1.5rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    background-color: transparent;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btn-outline:hover {
+    background-color: #fce7f3;
+    border-color: #f472b6;
+}
+
+/* Quantity Button */
+.qty-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 9999px;
+    background-color: #fce7f3;
+    color: #db2777;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: none;
+}
+
+.qty-btn:hover {
+    background-color: #f9a8d4;
+    color: white;
+}
+
+/* Loading Spinner */
+.spinner {
+    width: 40px;
+    height: 40px;
+    border: 3px solid #fce7f3;
+    border-top-color: #ec489a;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin: 0 auto;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .modal-content {
+        width: 95%;
+        padding: 1rem;
+    }
+    .hero-section {
+        border-radius: 1rem;
+    }
+}
+
+/* Image object fit */
+.product-image {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+/* Wishlist Heart Button */
+.wishlist-heart {
+    color: #d1d5db;
+    transition: all 0.2s ease;
+}
+
+.wishlist-heart:hover {
+    transform: scale(1.15);
+    color: #f472b6;
+}
+
+.wishlist-heart.active {
+    color: #ec489a;
+}
+
+.wishlist-heart.active:hover {
+    color: #db2777;
+}
